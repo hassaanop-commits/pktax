@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pktax"
+version = "0.1.0"
+description = "Pakistani salaried income tax as code, with sources: annual tax, Section 149 monthly withholding, take-home and gross-up for tax years 2026 and 2027."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Muhammad Hassaan"}]
+keywords = ["pakistan", "income-tax", "payroll", "fbr", "salary", "withholding", "finance-act-2026", "hr"]
+
+[project.scripts]
+pktax = "pktax:main"
+
+[tool.setuptools]
+py-modules = ["pktax"]
